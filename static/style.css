@@ -1,0 +1,412 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+/* CONTAINER */
+.container{
+    display:flex;
+    height:100vh;
+}
+
+/* ESQUERDA */
+.left{
+    width:58%;
+
+    background:#ffffff;
+
+    border-right:1px solid #e5e5e5;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+}
+
+.logo{
+    font-size:42px;
+    font-weight:bold;
+
+    margin-bottom:30px;
+
+    background:linear-gradient(
+        45deg,
+        #ff0069,
+        #ff7a00,
+        #8338ec
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.left h1{
+    font-size:56px;
+
+    line-height:1.2;
+
+    margin-bottom:20px;
+
+    color:#111;
+}
+
+.left p{
+    font-size:22px;
+
+    color:#666;
+
+    margin-bottom:40px;
+}
+
+.left img{
+    width:360px;
+
+    border-radius:30px;
+
+}
+
+/* DIREITA */
+.right{
+    width:42%;
+
+    background:#fafafa;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+}
+
+.login-box{
+    width:100%;
+    max-width:620px;
+}
+
+/* TOPO */
+.top{
+    display:flex;
+    align-items:center;
+
+    gap:20px;
+
+    margin-bottom:50px;
+}
+
+.back{
+    font-size:42px;
+
+    cursor:pointer;
+}
+
+.top h2{
+    font-size:28px;
+
+    font-weight:600;
+}
+
+/* FORM */
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input{
+    height:65px;
+
+    padding:0 20px;
+
+    margin-bottom:18px;
+
+    border:1px solid #d8d8d8;
+
+    border-radius:20px;
+
+    font-size:18px;
+
+    background:#ffffff;
+
+    outline:none;
+}
+
+/* BOTÃO LOGIN */
+.btn-login{
+    height:65px;
+
+    border:none;
+
+    border-radius:35px;
+
+    background:#9ec3f8;
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    cursor:pointer;
+}
+
+/* ESQUECEU */
+.forgot{
+    display:block;
+
+    text-align:center;
+
+    margin-top:30px;
+
+    text-decoration:none;
+
+    color:#111;
+
+    font-size:18px;
+}
+
+/* DIVISOR */
+.divider{
+    display:flex;
+    align-items:center;
+
+    margin:50px 0 30px;
+}
+
+.divider span{
+    flex:1;
+
+    height:1px;
+
+    background:#d8d8d8;
+}
+
+.divider p{
+    margin:0 15px;
+
+    color:#888;
+}
+
+/* FACEBOOK */
+.btn-facebook{
+    width:100%;
+
+    height:60px;
+
+    border-radius:30px;
+
+    border:1px solid #d8d8d8;
+
+    background:white;
+
+    font-size:18px;
+
+    margin-bottom:20px;
+
+    cursor:pointer;
+}
+
+/* CRIAR */
+.btn-create{
+    width:100%;
+
+    height:60px;
+
+    border-radius:30px;
+
+    border:2px solid #1877f2;
+
+    background:white;
+
+    color:#1877f2;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+}
+
+/* META */
+.meta{
+    text-align:center;
+
+    margin-top:40px;
+
+    color:#1877f2;
+
+    font-size:24px;
+
+    font-weight:600;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+
+    .left{
+        display:none;
+    }
+
+    .right{
+        width:100%;
+    }
+
+}
+
+/* ESQUERDA */
+.left{
+    width:58%;
+
+    background:#f5f5f5;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    padding-top:20px;
+
+    overflow:hidden;
+}
+
+/* LOGO */
+.insta-logo{
+    width:95px;
+
+    align-self:flex-start;
+
+    margin-left:80px;
+
+    margin-bottom:40px;
+}
+
+/* TITULO */
+.left h1{
+    font-size:58px;
+
+    font-weight:400;
+
+    text-align:center;
+
+    line-height:1.2;
+
+    color:#111;
+
+    margin-bottom:15px;
+}
+
+/* TEXTO COLORIDO */
+.left h2{
+
+    font-size:64px;
+
+    font-weight:500;
+
+    background:linear-gradient(
+        90deg,
+        #ff6a00,
+        #ff0069,
+        #8338ec
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    margin-bottom:40px;
+}
+
+/* IMAGEM */
+.cards{
+    width:430px;
+
+    margin-top:10px;
+
+    margin-left:200px;
+}
+
+.cards{
+    width:430px;
+
+    margin-top:10px;
+
+    transform:translateX(200px);
+}
+
+/* CELULAR */
+@media(max-width:900px){
+
+    .insta-logo{
+        margin-left:0;
+
+}
+
+
+
+/* RESPONSIVO CELULAR */
+@media(max-width:900px){
+    .insta-logo{
+        margin-left:0;}
+
+    /* ESCONDE ESQUERDA */
+    .left{
+        display:none;
+    }
+
+    /* DIREITA */
+    .right{
+        width:100%;
+
+        padding:25px;
+    }
+
+    /* BOX */
+    .login-box{
+        max-width:100%;
+    }
+
+    /* TITULO */
+    .top h2{
+        font-size:22px;
+    }
+
+    /* INPUTS */
+    input{
+        height:58px;
+
+        font-size:16px;
+
+        border-radius:16px;
+    }
+
+    /* BOTÃO */
+    .btn-login{
+        height:58px;
+
+        font-size:18px;
+    }
+
+    .btn-facebook,
+    .btn-create{
+        height:54px;
+
+        font-size:16px;
+    }
+
+    /* ESQUECEU */
+    .forgot{
+        font-size:16px;
+    }
+
+    /* META */
+    .meta{
+        font-size:18px;
+    }
+
+}

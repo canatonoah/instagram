@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Social Login</title>
+
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- esquerda -->
+<div class="left">
+
+    <!-- logo -->
+    <img class="insta-logo"
+         src="https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp">
+
+    <!-- titulo -->
+    <h1>
+        Veja momentos do dia a dia dos seus
+    </h1>
+
+    <!-- gradiente -->
+    <h2>
+        amigos próximos.
+    </h2>
+
+
+</div>
+
+    <!-- direita -->
+    <div class="right">
+
+        <div class="login-box">
+
+            <div class="top">
+
+                <span class="back">‹</span>
+
+                <h2>Entrar</h2>
+
+            </div>
+
+            <form action="/login" method="POST">
+
+    <input type="text"
+           name="usuario"
+           placeholder="Usuário ou email">
+
+    <input type="password"
+           name="senha"
+           placeholder="Senha">
+
+    <button class="btn-login">
+        Entrar
+    </button>
+
+</form>
+
+            <a href="#" class="forgot">
+                Esqueceu a senha?
+            </a>
+
+            <div class="divider">
+
+                <span></span>
+
+                <p>OU</p>
+
+                <span></span>
+
+            </div>
+
+            <button class="btn-facebook">
+                Entrar com facebook
+            </button>
+
+            <button class="btn-create">
+                Criar nova conta
+            </button>
+
+            <div class="meta">
+                Meta
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
